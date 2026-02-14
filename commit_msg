@@ -1,0 +1,6 @@
+feat: setup Android MySQL connection tester
+
+- Integrated MySQL JDBC Connector 5.1.49 for Android compatibility.
+- Implemented professional XML-based UI with custom themes.
+- Added dynamic database testing functionality (Host, Port, DB Name, Credentials).
+- Fixed SQLType compatibility issues for Android Runtime.
